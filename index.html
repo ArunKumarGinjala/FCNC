@@ -1,40 +1,62 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <title>Student Profile</title>
-  <style>
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      background: #f0f2f5;
-      margin: 0;
-      font-family: Arial, sans-serif;
-    }
-
-    .card {
-      text-align: center;
-      padding: 20px;
-      border-radius: 10px;
-      background: #fff;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-      width: 300px;
-    }
-
-    .image {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      margin-bottom: 10px;
-      object-fit: cover;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="form-wrap">
+    <h1>Student Registration Form</h1>
+    <p class="lead">Fill in this form to register</p>
 
-  <div id="root"></div>
+    <form class="reg-form" action="#" method="post" autocomplete="off">
+      <label class="field-label">First Name
+        <input type="text" name="first" placeholder="Enter your first name">
+      </label>
 
-  <script src="script.js"></script> 
+      <label class="field-label">Last Name
+        <input type="text" name="last" placeholder="Enter your last name">
+      </label>
+
+      <label class="field-label">E-mail
+        <input type="email" name="email" placeholder="Enter your e-mail">
+      </label>
+
+      <label class="field-label">Date of Birth
+        <input type="date" name="dob">
+      </label>
+
+      <label class="field-label">Set Username
+        <input type="text" name="username" placeholder="Set Username">
+      </label>
+
+      <label class="field-label">Set Password
+        <input type="password" name="password" placeholder="Set password">
+      </label>
+
+      <div class="group">
+        <div class="group-title">Gender</div>
+        <label class="radio"><input type="radio" name="gender" value="male"> Male</label>
+        <label class="radio"><input type="radio" name="gender" value="female"> Female</label>
+        <label class="radio"><input type="radio" name="gender" value="others"> Others</label>
+      </div>
+
+      <label class="field-label">Course :
+        <select name="course">
+          <option>Course</option>
+          <option>B.Sc</option>
+          <option>B.Tech</option>
+          <option>BCA</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+      <div class="btn-row">
+        <button type="submit" class="btn">Register</button>
+      </div>
+    </form>
+  </div>
 </body>
 </html>

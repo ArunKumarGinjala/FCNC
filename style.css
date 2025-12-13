@@ -1,0 +1,103 @@
+/* Styles to match the provided Student Registration Form image */
+:root{
+  --card-bg:#f59f00; /* orange similar to image */
+  --card-border:#e58f00;
+  --page-bg:#ffffff;
+  --label-color:#222;
+}
+
+html,body{
+  height:100%;
+  margin:0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background: var(--page-bg);
+}
+
+.form-wrap{
+  width:420px;
+  margin:40px auto;
+  background:var(--card-bg);
+  padding:28px 32px;
+  border-radius:8px;
+  box-shadow:0 2px 0 rgba(0,0,0,0.08);
+  border:4px solid rgba(0,0,0,0.03);
+  color:#111;
+}
+
+.form-wrap h1{
+  margin:0 0 6px 0;
+  font-size:28px;
+  text-align:left;
+}
+
+.lead{
+  margin:0 0 18px 0;
+  font-size:14px;
+}
+
+.reg-form{
+  display:block;
+}
+
+.field-label{
+  display:block;
+  margin:12px 0;
+  font-weight:700;
+}
+
+.field-label input[type="text"],
+.field-label input[type="email"],
+.field-label input[type="password"],
+.field-label input[type="date"],
+.field-label select{
+  display:block;
+  margin-top:6px;
+  padding:6px 8px;
+  width:260px;
+  border-radius:3px;
+  border:1px solid rgba(0,0,0,0.25);
+  box-sizing:border-box;
+  background:#fff;
+  font-family:inherit;
+}
+
+.field-label select{
+  height:30px;
+}
+
+.group{
+  margin:10px 0 6px 0;
+}
+
+.group-title{
+  font-weight:700;
+  margin-bottom:6px;
+}
+
+.radio{
+  display:block;
+  margin:4px 0;
+  font-weight:normal;
+}
+
+.btn-row{
+  margin-top:18px;
+}
+
+.btn{
+  padding:6px 12px;
+  border-radius:3px;
+  border:1px solid rgba(0,0,0,0.25);
+  background:#fff;
+  cursor:pointer;
+}
+
+/* smaller input widths for date to match look */
+.field-label input[type="date"]{
+  width:180px;
+}
+
+@media (max-width:480px){
+  .form-wrap{width:92%; padding:20px}
+  .field-label input{width:100%}
+}
